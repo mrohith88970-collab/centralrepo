@@ -15,6 +15,7 @@ function App() {
           ipsum dolores quibusdam voluptatum corporis, molestiae explicabo?
         </p>
         <h1>Vite + React</h1>
+        <h2>HI</h2>
       </div>
     </>
   )
