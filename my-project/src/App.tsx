@@ -16,6 +16,7 @@ function App() {
         </p>
         <h1>Vite + React</h1>
         <h2>HI</h2>
+        <h3>Hello</h3>
       </div>
     </>
   )
